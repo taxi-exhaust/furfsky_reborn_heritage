@@ -1,0 +1,1 @@
+{"model":{"type":"condition","property":"minecraft:fishing_rod/cast","on_true":{"type":"model","model":"legacy_rods:item/champ_rod_cast"},"on_false":{"type":"model","model":"legacy_rods:item/champ_rod"}}}

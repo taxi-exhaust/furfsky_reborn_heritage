@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:select","property":"catharsis:data_type","data_type":"modifier","cases":[{"when":"perfect","model":{"type":"catharsis:texture","layers":["armor_model:textures/entity/equipment/humanoid/perfect_13.png"]}}],"fallback":{"type":"catharsis:texture","layers":["armor_model:textures/entity/equipment/humanoid/perfect_12.png"]}}}

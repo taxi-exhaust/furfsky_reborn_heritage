@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"component","component":"item_model","cases":[{"when":"minecraft:ghast_tear","model":{"type":"model","model":"legacy_bows:item/starred_bone_boomerang_fired"}}],"fallback":{"type":"model","model":"item_ranged:item/starred_bone_boomerang"}}}

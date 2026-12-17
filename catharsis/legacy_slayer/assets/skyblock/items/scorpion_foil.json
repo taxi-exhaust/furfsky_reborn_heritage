@@ -1,0 +1,1 @@
+{"model":{"type":"condition","property":"component","predicate":"custom_data","value":"{wood_singularity_count:1}","on_true":{"type":"model","model":"legacy_slayer:item/thick_scorpion_foil"},"on_false":{"type":"model","model":"legacy_slayer:item/scorpion_foil"}}}
