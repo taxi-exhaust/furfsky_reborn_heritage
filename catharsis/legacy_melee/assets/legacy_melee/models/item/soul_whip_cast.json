@@ -1,1 +1,1 @@
-{"parent":"item/fishing_rod","textures":{"layer0":"legacy_melee:item/soul_whip_cast"}}
+{"parent":"legacy_melee:item/soul_whip","textures":{"layer0":"legacy_melee:item/soul_whip_cast"}}

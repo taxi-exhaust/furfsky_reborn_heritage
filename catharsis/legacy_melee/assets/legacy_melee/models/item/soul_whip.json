@@ -1,1 +1,1 @@
-{"parent":"item/fishing_rod","textures":{"layer0":"legacy_melee:item/soul_whip"}}
+{"parent":"item/fishing_rod","textures":{"layer0":"legacy_melee:item/soul_whip"},"display":{"firstperson_righthand":{"rotation":[0,90,25],"translation":[1.13,3.2,1.13],"scale":[0.68,0.68,0.68]},"firstperson_lefthand":{"rotation":[0,-90,-25],"translation":[1.13,3.2,1.13],"scale":[0.68,0.68,0.68]}}}
